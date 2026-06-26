@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martex-style SaaS Landing Page – Tailwind CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+
+        <nav class="nav">
+            <div class="container">
+                <div class="nav-container">
+                    <img src="image/logo-pink.png">
+
+                    <!-- <img src="image/logo-pink.png"> -->
+                    <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+
+                    <div class="MARTEX-NAVBAR">
+                        <ul>
+                            <li>
+                                <a href="#">About ▾</a>
+                                <ul class="submenu">
+                                    <li><a href="#">Why Martex?</a></li>
+                                    <li><a href="#">Integration</a></li>
+                                    <li><a href="#">How It Works</a></li>
+                                    <li><a href="#">Best Solution</a></li>
+                                    <li><a href="#">Testimonials</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Features</a></li>
+                            <li><a href="#">Pages ▾</a>
+                                <ul class="submenu">
+                                    <li><a href="#>">About Us</a></li>
+                                    <li><a href="#>">Our Team</a></li>
+                                    <li><a href="#>">Careers</a></li>
+                                    <li><a href="#>">Career Details</a></li>
+                                    <li><a href="#>">Contact Us</a></li>
+                                    <li><a href="#>">Core Features</a></li>
+                                    <li><a href="#>">Our Project</a></li>
+                                    <li><a href="#>">Project Details</a></li>
+                                    <li><a href="#>">Testimonials</a></li>
+                                    <li><a href="#>">Download Page</a></li>
+                                    <li><a href="#>">Pricing Page#1</a></li>
+                                    <li><a href="#>">Pricing page#2</a></li>
+                                    <li><a href="#>"> FAQs Page</a></li>
+                                    <li><a href="#>">Help Center</a></li>
+                                    <li><a href="#>">404 Page</a></li>
+                                    <li><a href="#>">BlogListing</a></li>
+                                    <li><a href="#>">Single Blog Post</a></li>
+                                    <li><a href="#>">Login Page</a></li>
+                                    <li><a href="#>">Signup Page</a></li>
+                                    <li><a href="#>">Reset Password</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Pracing</a></li>
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Sign in</a></li>
+                            <li><a href="#" class="signout-button">Sign out</a></li>
+                        </ul>
+                    </div>
+                </div>
+        </nav>
+        <!-- <script>
+            const toggle = document.querySelector(".menu-toggle");
+            const navbar = document.querySelector(".MARTEX-NAVBAR");
+
+            toggle.addEventListener("click", () => {
+                navbar.classList.toggle("active");
+            });
+        </script> -->
+        <script>
+            const toggle = document.querySelector(".menu-toggle");
+            const navbar = document.querySelector(".MARTEX-NAVBAR");
+
+            toggle.addEventListener("click", () => {
+                navbar.classList.toggle("active");
+            });
+
+            // submenu toggle
+            document.querySelectorAll(".MARTEX-NAVBAR ul li > a").forEach(link => {
+                link.addEventListener("click", function (e) {
+                    if (window.innerWidth <= 768) {
+                        const parent = this.parentElement;
+                        parent.classList.toggle("active");
+
+                        if (parent.querySelector(".submenu")) {
+                            e.preventDefault();
+                            parent.classList.toggle("active");
+                        }
+                    }
+                });
+            });
+        </script>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1>Content is the key to building an audience</h1>
+                    <p>Mauris donec turpis suscipit sapien ociis sagittis sapien tempor a volute ligula and aliquet
+                        tortor</p>
+                    <a href="#" class="cta-btn">Get started for free</a>
+                    <div class="note">
+                        ✓ No credit card needed, free 14-day trial
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="image/icon/hero-1-img.png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="strategy-section">
+        <div class="container">
+            <div class="strategy-container">
+                <div class="strategy">
+                    <h2>Build a customer-centric marketing strategy</h2>
+                    <p class="sub-text">Ligula risus auctor tempus magna feugiat lacinia.</p>
+                </div>
+                <div class="services">
+                    <div class="service-box">
+                        <div class="icon"> <i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                        <h3>Market Research</h3>
+                        <p>Luctus augue egestas undo ultrice and quisque lacus</p>
+                    </div>
+                    <div class="service-box">
+                        <div class="icon"> <i class="fa-slab-press fa-regular fa-lightbulb"></i></div>
+                        <h3>User Experience</h3>
+                        <p>Luctus augue egestas undo ultrice and quisque lacus</p>
+                    </div>
+                    <div class="service-box">
+                        <div class="icon"><i class="fa-solid fa-arrow-trend-down"></i></div>
+                        <h3>Digital Marketing</h3>
+                        <p>Luctus augue egestas undo ultrice and quisque lacus</p>
+                    </div>
+                    <div class="service-box">
+                        <div class="icon"> <i class="fa-sharp fa-regular fa-chart-bar"></i></div>
+                        <h3>SEO Services</h3>
+                        <p>Luctus augue egestas undo ultrice and quisque lacus</p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="visitors">
+        <div class="visitor-container">
+            <div class="visitor-image">
+                <img src="image/icon/img-10.png" alt="visitor">
+            </div>
+            <div class="visitor-text">
+                <p>ENHANCE ENGAGEMENT</p>
+                <H1>Engage your most valuable visitors</H1>
+                <p>Sodales tempor sapien quaerat ipsum undo congue laoreet
+                    turpis neque auctor turpis vitae dolor luctus placerat magna
+                    and ligula cursus purus vitae purus an ipsum suscipit</p>
+                <h2>Digits that define growth</h2>
+                <ul>
+                    <li>Sapien quaerat tempor an ipsum laoreet purus and sapien
+                        dolor an ultrice ipsum aliquam undo congue cursus dolor</li>
+                    <li>Purus suscipit cursus vitae cubilia magnis volute egestas
+                        vitae sapien turpis ultrice auctor congue magna placerat</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="grows">
+        <div class="container">
+            <div class="grows-container">
+                <div class="grows-text">
+                    <h3>Solution that grows with you</h3>
+                    <p>Sodales tempor sapien quaerat ipsum undo congue laoreet turpis neque auctor turpis vitae
+                        dolor luctus placerat magna and ligula cursus purus vitae purus an ipsum suscipit</p>
+                    <h3>Connect your data sources</h3>
+                    <p>Tempor sapien sodales quaerat ipsum undo congue laoreetturpis neque auctor turpis vitae dolor
+                        luctus placerat magna and ligula cursus purus an ipsum vitae suscipit purus</p>
+                    <ul>
+                        <li>Tempor sapien quaerat an ipsum laoreet purus and sapiendolor an ultrice ipsum aliquam
+                            undo congue dolor cursus</li>
+                        <li>Cursus purus suscipit vitae cubilia magnis volute egestasvitae sapien turpis ultrice
+                            auctor congue magna placerat</li>
+                    </ul>
+                </div>
+                <div class="grows-image">
+                    <img src="image/icon/img-06.png" alt="grows">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="marketing-section">
+        <div class="container">
+            <div class="marketing-container">
+
+                <div class="market">
+                    <h1>Reach your audience through social media marketing</h1>
+                    <p class="sub-text">Ligula risus auctor tempus magna feugiat lacinia.</p>
+                </div>
+
+                <div class="marketing-cards">
+                    <div class="market-card">
+                        <div class="market-integration"><b>Marketing Integrations</b></div>
+                        <p class="market-text">Aliquam a augue suscipit luctus diam neque purus ipsumneque and dolor
+                            primis libero</p>
+                        <img src="image/icon/f_06_dark.png" alt="">
+                    </div>
+
+                    <div class="productive-card">
+                        <img src="image/icon/f_04.png" alt="">
+                        <div class="market-integration"><b>Productivity Focused</b></div>
+                        <p class="market-text">Aliquam a augue suscipit luctus diam neque purus ipsum neque and
+                            dolor primis libero</p>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <p1 class="num"><b>89k</b></p1>
+                        <p>Porta justo integer and velna vitae auctor</p>
+                    </div>
+                    <div class="stat">
+                        <p1 class="num"><b>76%</b></p1>
+                        <p>Ligula magna suscipit vitae and rutrum</p>
+                    </div>
+                    <div class="stat">
+                        <p1 class="num"><b>4.93</b></p1>
+                        <p>Sagittis congue augue egestas an egestas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="work-section">
+        <div class="container">
+            <div class="work-container">
+
+                <div class="work-image">
+                    <img src="image/icon/img-03.png" alt="">
+                </div>
+
+                <div class="work-text">
+                    <h2>The smarter way to work</h2>
+                    <p>Sodales tempor sapien quaerat ipsum undo congue laoreet turpis neque
+                        auctor turpis vitae dolor luctus placerat magna and ligula cursus purus
+                        vitae purus an ipsum suscipit</p>
+                    <h2>Full access to all features</h2>
+                    <ul>
+                        <li>Cursus purus suscipit vitae cubilia magnis volute egestas vitae sapien
+                            turpis sodales magna undo aoreet primis</li>
+                        <li>Tempor sapien quaerat an ipsum laoreet purus and sapien dolor an
+                            ultrice ipsum aliquam undo congue dolor cursus purus congue and
+                            ipsum purus sapien a blandit</li>
+                    </ul>
+                    <a href="#" class="whats-btn">what's possible?</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="solution-section">
+        <div class="container">
+            <div class="solution-container">
+
+                <div class="solution-text">
+                    <p>One-Stop Solution</p>
+                    <h1>Smart solutions, real-time results</h1>
+                    <p>Sodales tempor sapien quaerat ipsum and congue undo
+                        laoreet turpis neque auctor turpis vitae dolor luctus placerat
+                        magna ligula and cursus vitae</p>
+                    <ul>
+                        <li>Magna dolor luctus at egestas sapien </li>
+                        <li>Cursus purus suscipit vitae cubilia magnis volute egestas
+                            vitae sapien turpis ultrice auctor congue varius magnis</li>
+                        <li>Volute turpis dolores and sagittis congue</li>
+                    </ul>
+                </div>
+
+                <div class="solution">
+                    <div class="solution-box">
+                        <div class="icon"><i class="fa-brands fa-buffer"></i></div>
+                        <h5>Content Marketing</h5>
+                        <p>Porta semper lacus and cursus feugiat at primis ultrice a ligula auctor</p>
+                    </div>
+
+                    <div class="solution-box">
+                        <div class="icon"><i class="fa-solid fa-arrow-pointer"></i></div>
+                        <h5>Pay Per Click (PPC)</h5>
+                        <p>Porta semper lacus and cursus feugiat at primis ultrice a ligula auctor</p>
+                    </div>
+
+                    <div class="solution-box">
+                        <div class="icon"><i class="fa-solid fa-video"></i></div>
+                        <h5>Video Marketing</h5>
+                        <p>Porta semper lacus and cursus feugiat at primis ultrice a ligula auctor</p>
+                    </div>
+
+                    <div class="solution-box">
+                        <div class="icon"><i class="fa-solid fa-chart-simple"></i></div>
+                        <h5>Business Analytics</h5>
+                        <p>Porta semper lacus and cursus feugiat at primis ultrice a ligula auctor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tool-section">
+        <div class="container">
+            <div class="tool-container">
+
+                <div class="tool-image">
+                    <img src="image/icon/img-02.png" alt="">
+                </div>
+
+                <div class="tool-text">
+                    <p>Easy Integration</p>
+                    <h1>Plug your essential tools in few clicks</h1>
+                    <ul>
+                        <li>Cursus purus suscipit vitae cubilia magnis volute egestas vitae sapien turpis sodales
+                            magna undo aoreet primis</li>
+                        <li>Tempor sapien quaerat an ipsum laoreet purus and sapien dolor an
+                            ultrice ipsum aliquam undo congue dolor cursus purus congue and
+                            ipsum purus sapien a blandit</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="track-section">
+        <div class="container">
+            <div class="track-container">
+
+                <div class="track-text">
+                    <h1>Track the progress towards objectives with key results</h1>
+                    <p class="sub-text">Ligula risus auctor tempus magna feugiat lacinia.</p>
+                </div>
+
+                <div class="track-image">
+                    <img src="image/icon/dashboard-01.png" alt="">
+                </div>
+
+                <div class="track-logo">
+                    <p>Martex is loved and trusted by thousands:</p>
+                </div>
+
+
+                <div class="swiper logoSwiper">
+                    <div class="swiper-wrapper">
+
+                        <div class="swiper-slide"><img src="image/icon/brand-1.png"></div>
+                        <div class="swiper-slide"><img src="image/icon/brand-2.png"></div>
+                        <div class="swiper-slide"><img src="image/icon/brand-4.png"></div>
+                        <div class="swiper-slide"><img src="image/icon/brand-5.png"></div>
+                        <div class="swiper-slide"><img src="image/icon/brand-6.png"></div>
+                        <div class="swiper-slide"><img src="image/icon/brand-7.png"></div>
+                        <div class="swiper-slide"><img src="image/icon/brand-8.png"></div>
+                        <div class="swiper-slide"><img src="image/icon/brand-9.png"></div>
+                        <div class="swiper-slide"><img
+                                src="https://martex-tailwindcss.ibthemespro.com/images/brand-7.png"></div>
+
+                    </div>
+                    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+                    <script>
+                        var swiper = new Swiper(".logoSwiper", {
+                            slidesPerView: 5,
+                            spaceBetween: 20,
+                            loop: true,
+
+                            autoplay: {
+                                delay: 1500,
+                                disableOnInteraction: false,
+                            },
+
+                            speed: 600,
+
+                            breakpoints: {
+                                0: {
+                                    slidesPerView: 2
+                                },
+                                576: {
+                                    slidesPerView: 3
+                                },
+                                768: {
+                                    slidesPerView: 4
+                                },
+                                992: {
+                                    slidesPerView: 5
+                                }
+                            }
+                        });
+                    </script>
+                </div>
+
+                <!-- <div class="track-logo-image">
+                    <img src="image/icon/brand-1.png" alt="">
+                    <img src="image/icon/brand-2.png" alt="">
+                    <img src="image/icon/brand-4.png" alt="">
+                    <img src="image/icon/brand-5.png" alt="">
+                    <img src="image/icon/brand-6.png" alt="">
+                    <img src="image/icon/brand-7.png" alt="">
+                    <img src="image/icon/brand-8.png" alt="">
+                    <img src="image/icon/brand-9.png" alt="">
+                    <img src="https://martex-tailwindcss.ibthemespro.com/images/brand-7.png" alt="">
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <section class="complete-section">
+        <div class="container">
+            <div class="complete-container">
+
+                <div class="complete-text">
+                    <h1>The Complete Solutions</h1>
+                    <p class="sub-text">Ligula risus auctor tempus magna feugiat lacinia.</p>
+                </div>
+
+                <div class="complete-image">
+                    <div class="complete-box">
+                        <img src="image/icon/f_01.png" alt="">
+                        <p class="complete-text"><b>Intuitive Dashboard</b></p>
+                        <p class="subcomplete-text">Luctus egestas augue undo ultrice aliquam in lacus congue
+                            dapibus</p>
+                    </div>
+                    <div class="complete-box">
+                        <img src="image/icon/f_05.png" alt="">
+                        <p class="complete-text"><b>Effortless Integration</b></p>
+                        <p class="subcomplete-text">Tempor laoreet augue undo ultrice aliquam in lacusq luctus
+                            feugiat</p>
+                    </div>
+                    <div class="complete-box">
+                        <img src="image/icon/f_02.png" alt="">
+                        <p class="complete-text"><b>Engagement Analysis</b></p>
+                        <p class="subcomplete-text">Egestas luctus augue undo ultrice aliquam in lacus feugiat
+                            cursus</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="achieve-section">
+        <div class="container">
+            <div class="achieve-container">
+                <div class="achieve-text">
+                    <p class="sub-text">Productivity Focused</p>
+                    <h1 class="main-text"><b>Achieve more with better workflows</b></h1>
+                    <p>Sodales tempor sapien quaerat ipsum undo congue laoreet turpis neque
+                        auctor turpis vitae dolor luctus placerat magna and ligula cursus purus
+                        vitae purus an ipsum suscipit</p>
+                    <ul>
+                        <li>Magna dolor luctus at egestas sapien </li>
+                        <li>Cursus purus suscipit vitae cubilia magnis volute egestas
+                            vitae sapien turpis ultrice auctor congue varius magnis</li>
+                        <li>Volute turpis dolores and sagittis congue</li>
+                    </ul>
+                </div>
+                <div class="achieve-image">
+                    <img src="image/icon/img-13.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="discover-section">
+        <div class="container">
+            <div class="discover-container">
+
+                <div class="discover-text">
+                    <h1>Discover insights across all your data with Martex</h1>
+                    <p class="sub-text">Ligula risus auctor tempus magna feugiat lacinia.</p>
+                </div>
+                <div class="discover-image">
+                    <img src="image/icon/img-19.png" alt="">
+                    <a href="#" class="monitor-btn">monitor your activity</a>
+                    <p class="sub-text3">Free 14 days trial | Exclusive Support | No Fees</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="register-section">
+        <div class="container">
+            <div class="register-container">
+
+                <div class="register-image">
+                    <img src="image/icon/img-09.png" alt="">
+                </div>
+
+                <div class="register-text">
+
+                    <div class="step">
+                        <div class="step1"></div>
+                        <div class="number">1</div>
+                        <div class="num-text">
+                            <h3>Register in 30 seconds</h3>
+                            <p class="sub-text">Ligula risus auctor tempus feugiat dolor lacinia nemo purus in
+                                lipsum purus sapien quaerat a primis viverra tellus vitae luctus
+                                dolor ipsum neque ligula quaerat</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step1"></div>
+                        <div class="number">2</div>
+                        <div class="num-text">
+                            <h3>Register in 30 seconds</h3>
+                            <p class="sub-text">Ligula risus auctor tempus feugiat dolor lacinia nemo purus in
+                                lipsum purus sapien quaerat a primis viverra tellus vitae luctus
+                                dolor ipsum neque ligula quaerat</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step1"></div>
+                        <div class="number">3</div>
+                        <div class="num-text">
+                            <h3>Register in 30 seconds</h3>
+                            <p class="sub-text">Ligula risus auctor tempus feugiat dolor lacinia nemo purus in
+                                lipsum purus sapien quaerat a primis viverra tellus vitae luctus
+                                dolor ipsum neque ligula quaerat</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="clint-section">
+        <div class="container">
+            <div class="clint-container">
+
+                <div class="clint-text">
+                    <h1>Here’s what our amazing clients are saying</h1>
+                    <p class="sub-text">Ligula risus auctor tempus magna feugiat lacinia.</p>
+                </div>
+
+
+                <div class="swiper mySwiper">
+
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <p class="quote">❝</p>
+                            <p class="clint-text1">Etiam sapien sagittis congue augue a massa varius egestas ultrice
+                                varius
+                                magna a tempus aliquet undo cursus suscipit</p>
+                            <div class="clint-box">
+                                <img src="image/icon/review-author-1.jpg" alt="">
+                                <div>
+                                    <h5>Scott Boxer</h5>
+                                    <span class="span-text">@scott_boxer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <p class="quote">❝</p>
+                            <p class="clint-text1">At sagittis congue augue diam egestas magna an ipsum vitae purus
+                                ipsum
+                                primis
+                                and cubilia laoreet augue egestas a luctus donec ltrice ligula porta augue magna
+                                suscipit
+                                lectus gestas</p>
+
+
+                            <div class="clint-box">
+                                <img src="image/icon/review-author-2.jpg" alt="">
+                                <div>
+                                    <h5>Joel Peterson</h5>
+                                    <span class="span-text">Internet Surfer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <p class="quote">❝</p>
+                            <p class="clint-text1">Mauris gestas magnis a sapien etiam sapien congue an augue egestas
+                                and
+                                ultrice
+                                vitae purus diam an integer congue magna ligula egestas magna suscipit</p>
+                            <div class="clint-box">
+                                <img src="image/icon/review-author-3.jpg" alt="">
+                                <div>
+                                    <h5>Marisol19</h5>
+                                    <span class="span-text">@Mariso119</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <p class="quote">❝</p>
+                            <p class="clint-text1">Mauris donec a magnis sapien etiam pretium a congue augue volutpat
+                                lectus
+                                aenean magna and undo mauris lectus laoreet tempor egestas rutrum
+                            </p>
+                            <div class="clint-box">
+                                <img src="image/icon/review-author-4.jpg" alt="">
+                                <div>
+                                    <h5>Leslie D.</h5>
+                                    <span class="span-text">Web DEveloper</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <p class="quote">❝</p>
+                            <p class="clint-text1">An augue cubilia undo laoreet magna suscipit egestas ipsum lectus
+                                purus
+                                ipsum
+                                and primis augue an ultrice ligula egestas suscipit a lectus gestas auctor
+                                tempus feugiat impedit
+                            </p>
+                            <div class="clint-box">
+                                <img src="image/icon/review-author-5.jpg" alt="">
+                                <div>
+                                    <h5>Jennifer Harper</h5>
+                                    <span class="span-text">App Developer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <p class="quote">❝</p>
+                            <p class="clint-text1">An augue cubilia laoreet undo magna ipsum semper suscipit egestas
+                                magna
+                                ipsum
+                                ligula a vitae purus and ipsum primis cubilia magna suscipit
+                            </p>
+                            <div class="clint-box">
+                                <img src="image/icon/review-author-6.jpg" alt="">
+                                <div>
+                                    <h5>Jonathan Barnes</h5>
+                                    <span class="span-text">jquery developer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <p class="quote">❝</p>
+                            <p class="clint-text1">Augue egestas porta tempus volutpat egestas augue cubilia laoreet a
+                                magna
+                                suscipit luctus dolor blandit vitae purus neque tempus an aliquet porta gestas
+                                rutrum blandit vitae
+                            </p>
+                            <div class="clint-box">
+                                <img src="image/icon/review-author-7.jpg" alt="">
+                                <div>
+                                    <h5>Mike Harris</h5>
+                                    <span class="span-text">Graphic Designer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <p class="quote">❝</p>
+                            <p class="clint-text1">Augue at vitae purus tempus egestas volutpat augue undo cubilia
+                                laoreet
+                                magna
+                                suscipit luctus dolor blandit at purus tempus feugiat impedit
+                            </p>
+
+                            <div class="clint-box">
+                                <img src="image/icon/review-author-8.jpg" alt="">
+                                <div>
+                                    <h5>Evelyn Martines</h5>
+                                    <span class="span-text">WordPress Consultant</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <p class="quote">❝</p>
+                            <p class="clint-text1">Etiam sapien sagittis congue augue a massa varius egestas ultrice
+                                varius
+                                magna a tempus aliquet undo cursus suscipit</p>
+                            <div class="clint-box">
+                                <img src="image/icon/review-author-1.jpg" alt="">
+                                <div>
+                                    <h5>Scott Boxer</h5>
+                                    <span class="span-text">@scott_boxer</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- </div> -->
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+
+                <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+                <script>
+                    var swiper = new Swiper(".mySwiper", {
+                        slidesPerView: 3,
+                        spaceBetween: 30,
+                        loop: true, // optional (smooth infinite scroll)
+
+                        autoplay: {
+                            delay: 2000, // 2 second ma slide change
+                            disableOnInteraction: false, // user swipe kare to pan continue rahe
+                        },
+                        breakpoints: {
+                            0: {
+                                slidesPerView: 1,   // 📱 mobile
+                            },
+                            576: {
+                                slidesPerView: 2,   // 📱 tablet small
+                            },
+                            992: {
+                                slidesPerView: 3,   // 💻 desktop
+                            }
+                        }
+
+                        // centeredSlides: false,
+                        // // pagination: {
+                        //     el: ".swiper-pagination",
+                        //     clickable: true,
+                        // },
+                    });
+
+                </script>
+
+                <!-- <div class="card">
+                    <p class="quote">❝</p>
+                    <p class="clint-text1">Etiam sapien sagittis congue augue a massa varius egestas ultrice varius magna
+                    a tempus aliquet undo cursus suscipit</p>
+                    <div class="clint-box">
+                        <img src="image/icon/review-author-1.jpg" alt="">
+                        <div>
+                            <h5>Scott Boxer</h5>
+                            <span class="span-text">@scott_boxer</span>
+                        </div>                       
+                    </div>
+                </div> -->
+                <!-- </div> -->
+                <div class="dots">
+                    <span onclick="move(0)" class="dot"></span>
+                    <span onclick="move(1)" class="dot"></span>
+                    <span onclick="move(2)" class="dot"></span>
+                </div>
+
+
+
+                <div class="ratings">
+
+                    <div class="rating-text">
+                        <p class="sub-text">Our clients love us as much as we love them</p>
+                    </div>
+
+                    <div class="rating-image">
+
+                        <div class="rating-box">
+                            <img src="image/icon/brand-21.png" alt="">
+                            <div class="review">
+                                <p class="star">★★★★☆</p>
+                                <p class="num-rate">4.7/5</p>
+                            </div>
+
+                        </div>
+                        <div class="rating-box">
+                            <img src="image/icon/brand-22.png" alt="">
+                            <div class="review">
+                                <p class="star">★★★★☆</p>
+                                <p class="num-rate"> 4.95/5</p>
+                            </div>
+
+                        </div>
+                        <div class="rating-box">
+                            <img src="image/icon/brand-23.png" alt="">
+                            <div class="review">
+                                <p class="star">★★★★☆</p>
+                                <p class="num-rate"> 4.24/5</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="automate-section">
+        <div class="container">
+            <div class="automate-container">
+
+                <div class="automate-text">
+                    <h1>Automate your workflow with our integrations</h1>
+                    <p class="sub-text">Ligula risus auctor tempus magna feugiat lacinia.</p>
+                </div>
+
+                <div class="automate-img">
+                    <div class="automate-box">
+                        <img src="https://martex-tailwindcss.ibthemespro.com/images/png_icons/tool-1.png" alt="">
+                        <h6>Zapier</h6>
+                    </div>
+                    <div class="automate-box">
+                        <img src="https://martex-tailwindcss.ibthemespro.com/images/png_icons/tool-2.png" alt="">
+                        <h6>Google Analysis</h6>
+                    </div>
+                    <div class="automate-box">
+                        <img src="https://martex-tailwindcss.ibthemespro.com/images/png_icons/tool-3.png" alt="">
+                        <h6>Amplitude</h6>
+                    </div>
+                    <div class="automate-box">
+                        <img src="https://martex-tailwindcss.ibthemespro.com/images/png_icons/tool-4.png" alt="">
+                        <h6>Hubspot</h6>
+                    </div>
+                    <div class="automate-box">
+                        <img src="https://martex-tailwindcss.ibthemespro.com/images/png_icons/tool-5.png" alt="">
+                        <h6>MailChimp</h6>
+                    </div>
+                </div>
+                <div class="integration-btn">
+                    <a href="#">View all integration</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="question-section">
+        <div class="container">
+            <div class="question-container">
+
+                <div class="question-text">
+                    <h1>Questions & Answers</h1>
+                    <p class="sub-text">Ligula risus auctor tempus magna feugiat lacinia.</p>
+                </div>
+                <div class="question-answer">
+                    <div class="question">
+                        <h4>1. Getting started with Martex</h4>
+                        <p class="sub-text">Etiam amet mauris suscipit in odio integer congue metus and vitae arcu
+                            mollis blandit ultrice ligula egestas magna suscipit lectus magna suscipit luctus blandit
+                            and laoreet</p>
+                    </div>
+                    <div class="question">
+                        <h4>4. How does Martex handle my privacy?</h4>
+                        <p class="sub-text">Quaerat sodales sapien euismod blandit purus a purus ipsum primis in cubilia
+                            laoreet augue luctus dolor luctus</p>
+                        <p class="sub-text">An enim nullam tempor sapien gravida donec congue metus. Vitae arcu mollis
+                            blandit integer nemo volute velna</p>
+                    </div>
+                    <div class="question">
+                        <h4>2. What's inside the package?</h4>
+                        <p class="sub-text">An enim nullam tempor sapien gravida donec ipsum and enim porta justo
+                            integer at velna vitae auctor integer congue undo magna laoreet augue pretium purus pretium
+                            ligula</p>
+                    </div>
+                    <div class="question">
+                        <h4>5. I have an issue with my account</h4>
+                        <p class="sub-text">Cubilia laoreet augue egestas and luctus donec curabite diam vitae dapibus
+                            libero and quisque gravida donec neque blandit justo aliquam molestie nunc sapien justo</p>
+                    </div>
+                    <div class="question">
+                        <h4>3. How do I choose a plan?</h4>
+                        <ul>
+                            <li>Fringilla risus, luctus mauris orci auctor purus ligula euismod pretium purus pretium
+                                rutrum tempor sapien</li>
+                            <li>Nemo ipsam egestas volute undo turpis purus lipsum primis aliquam sapien quaerat sodales
+                                pretium a purus</li>
+                        </ul>
+                    </div>
+                    <div class="question">
+                        <h4>6. Can I cancel at anytime?</h4>
+                        <p class="sub-text">An enim nullam tempor sapien gravida donec ipsum and enim porta justo
+                            integer at velna vitae auctor integer congue undo magna laoreet augue pretium purus pretium
+                            ligula</p>
+                    </div>
+                </div>
+                <div class="qustion-co">
+                    <p class="question-contact">Have any questions? <a href="#" class="getin-btn"> Get in Touch</a></p>
+                </div>
+                <div class="staring">
+                    <div class="starting-box">
+                        <h1>Starting with Martex is easy, fast and free</h1>
+                        <p class="start-text">It only takes a few clicks to get started</p>
+                        <a href="#" class="getstart-btn">Get started for free</a>
+                        <p>Free for 14 days, no credit card required</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-logo">
+                <img src="https://martex-tailwindcss.ibthemespro.com/images/logo-pink.png" alt="">
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <a href="">About Us</a>
+                <a href="">Our Blog</a>
+                <a href="">Customers</a>
+                <a href="">Community</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Product</h4>
+                <a href="">Integration</a>
+                <a href="">What's New</a>
+                <a href="">Pricing</a>
+                <a href="">Help Center</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Legal</h4>
+                <a href="">terms of Use</a>
+                <a href="">Privacy Policy</a>
+                <a href="">cookie Policy</a>
+                <a href="">Site Map</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Follow the Best</h4>
+                <div class="email-box">
+                    <input type="email" placeholder="Email Address">
+                    <button>→</button>
+                </div>
+            </div>
+            <!-- <div class="footer-line"></div>  -->
+            <div class="footer-bottom-line"></div>
+            <div class="footer-btn">
+                <p class="sub-text">© 2025 Martech. All Rights Reserved</p>
+                <div class="footer-icon">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="theme-btn"><i class="fa-solid fa-bars-progress"></i></div>
+
+    <!-- Theme Panel -->
+    <div class="theme-panel">
+        <h4>Theme Settings</h4>
+
+        <button id="mode-toggle">Dark Mode</button>
+
+        <div class="colors">
+            <span class="color" data-color="#ff9800"></span>
+            <span class="color" data-color="#7b2ff7"></span>
+            <span class="color" data-color="#00c9a7"></span>
+            <span class="color" data-color="#ff9800"></span>
+        </div>
+
+        <button id="reset">Reset</button>
+    </div>
+    <script>
+
+        // Panel toggle
+        const btn = document.querySelector(".theme-btn");
+        const panel = document.querySelector(".theme-panel");
+
+        btn.onclick = () => {
+            panel.classList.toggle("active");
+        };
+
+        // Dark / Light mode
+        const modeBtn = document.getElementById("mode-toggle");
+
+        modeBtn.onclick = () => {
+            document.body.classList.toggle("dark");
+
+            if (document.body.classList.contains("dark")) {
+                modeBtn.innerText = "Light Mode";
+            } else {
+                modeBtn.innerText = "Dark Mode";
+            }
+        };
+
+        // Color change
+        const colors = document.querySelectorAll(".color");
+
+        colors.forEach(color => {
+            color.onclick = () => {
+                document.documentElement.style.setProperty("--main-color", color.dataset.color);
+            };
+        });
+
+        // Reset
+        document.getElementById("reset").onclick = () => {
+            document.body.classList.remove("dark");
+            document.documentElement.style.setProperty("--main-color", "#ff4d8d");
+        };
+
+    </script>
+    <!-- <script src="script.js"></script> -->
+</body>
+
+</html>
